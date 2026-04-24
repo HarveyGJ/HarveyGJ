@@ -1,10 +1,8 @@
 - 👋 Hi, I’m @HarveyGJ
 - 👀 I’m interested in Formula 1 and Aviation.
-- 🌱 I’m currently learning JavaScript.
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me eMail.
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: ...
+- I'm currently self teaching coding
+- I'm currently working on a F1-Dashboard project
+
 
 <!---
 HarveyGJ/HarveyGJ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
