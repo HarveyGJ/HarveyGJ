@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @HarveyGJ
 - 👀 I’m interested in Formula 1 and Aviation.
-- I'm currently self teaching coding
+- I'm currently self teaching Python
 - I'm currently working on a F1-Dashboard project
 
 
